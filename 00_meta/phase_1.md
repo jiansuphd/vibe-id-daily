@@ -341,7 +341,7 @@ This repository is maintained using the "knowledge compiler" concept.
 - **Voice**: Senior Instructional Designer — professional, precise
 - **Pedagogy**: Bloom's Taxonomy, UDL, WCAG 2.2, Quality Matters
 - **Dash style**: Use ` - ` (spaced hyphen), never em dash (—)
-- **Links**: All cross-references use relative file paths, never wikilinks `[[]]`
+- **Links**: All cross-references use relative file paths, never wikilinks `[](.md)`
 
 ## Operations
 

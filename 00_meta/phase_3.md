@@ -849,7 +849,7 @@ mdFiles.forEach(filePath => {
   // \(      - literal opening parenthesis for the URL
   // ([^)]+) - CAPTURE GROUP: the URL, one or more non-) characters
   // \)      - literal closing parenthesis
-  const linkRegex = /\[[^\]]+\]\(([^)]+)\)/g;
+  const linkRegex = /\[^\](%5E/.md)+\]\(([^)]+)\)/g;
   let match;
 
   while ((match = linkRegex.exec(cleaned)) !== null) {
