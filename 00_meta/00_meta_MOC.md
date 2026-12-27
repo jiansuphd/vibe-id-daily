@@ -29,6 +29,7 @@ Central index for repository configuration, scripts, and automation assets.
 - **[Work Plan](Work%20Plan.md)**: Current roadmap and active phase checklist.
 - **[Progress & Ops Log](progress.md)**: Phase checklist and append-only chronological ops log.
 - **[Export Chat](Export%20Chat.md)**: Session-by-session action log.
+- **[GitHub Badges](BADGES.md)**: Achievement badges guide and tracking.
 
 ---
 **Backlinks:** [Root MOC](../root_MOC.md)
